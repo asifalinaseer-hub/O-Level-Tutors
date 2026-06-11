@@ -6,9 +6,9 @@
 
   <title>O'Level Tutors | O Level & IGCSE English and Islamiyat Tuition</title>
 
-  <meta name="description" content="Professional O Level and IGCSE tuition for English Language 1123 and Islamiyat 2058 / 0493. Cambridge-focused lessons, past paper practice, model answers, and exam preparation support." />
+  <meta name="description" content="O'Level Tutors provides professional O Level and IGCSE tuition by Asif Ali, PhD Scholar with 10+ years of teaching experience. Cambridge-focused preparation for English Language 1123 and Islamiyat 2058 / 0493." />
 
-  <meta name="keywords" content="O Level tutor, IGCSE tutor, O Level English 1123, IGCSE English, O Level Islamiyat 2058, IGCSE Islamiyat 0493, Cambridge exam preparation, past paper preparation, online O Level classes, O Level tuition Pakistan" />
+  <meta name="keywords" content="O Level tutor, IGCSE tutor, O Level English 1123, IGCSE English, O Level Islamiyat 2058, IGCSE Islamiyat 0493, Cambridge exam preparation, past paper preparation, online O Level classes, O Level tuition Pakistan, Asif Ali tutor" />
 
   <style>
     * {
@@ -57,8 +57,7 @@
     .logo {
       font-size: 24px;
       font-weight: 800;
-      letter-spacing: 0.3px;
-      color: #ffffff;
+      color: white;
     }
 
     .logo span {
@@ -209,16 +208,45 @@
     }
 
     .section-title p {
-      max-width: 750px;
+      max-width: 760px;
       margin: auto;
       color: #4b5563;
       font-size: 17px;
     }
 
-    .cards {
+    .bg-light {
+      background: #f8fafc;
+    }
+
+    .cards,
+    .process,
+    .detail-grid,
+    .resource-grid,
+    .blog-grid,
+    .testimonial-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
       gap: 22px;
+    }
+
+    .cards {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .process {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .detail-grid,
+    .resource-grid,
+    .blog-grid,
+    .testimonial-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
     }
 
     .card {
@@ -241,9 +269,13 @@
       font-size: 21px;
     }
 
-    .card p {
+    .card p,
+    .card li {
       color: #4b5563;
-      margin-bottom: 15px;
+    }
+
+    .card ul {
+      margin: 15px 0 20px 18px;
     }
 
     .icon {
@@ -259,29 +291,26 @@
       margin-bottom: 18px;
     }
 
-    .bg-light {
-      background: #f8fafc;
-    }
-
-    .courses-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
     .course-card {
       border-left: 5px solid #d8a742;
     }
 
-    .course-card ul {
-      margin: 15px 0 20px 18px;
-      color: #374151;
+    .tag {
+      display: inline-block;
+      background: #eef6f5;
+      color: #0f766e;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
     }
 
-    .why-grid {
+    .why-grid,
+    .contact-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 28px;
+      gap: 32px;
       align-items: center;
     }
 
@@ -311,10 +340,9 @@
       color: #d8a742;
     }
 
-    .process {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
+    .why-box p {
+      color: #e5e7eb;
+      margin-bottom: 12px;
     }
 
     .step {
@@ -338,31 +366,6 @@
       font-weight: 800;
     }
 
-    .detail-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .resource-grid,
-    .blog-grid,
-    .testimonial-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .tag {
-      display: inline-block;
-      background: #eef6f5;
-      color: #0f766e;
-      padding: 5px 10px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
     .cta {
       background: linear-gradient(135deg, #071f45, #0f766e);
       color: white;
@@ -377,15 +380,9 @@
     }
 
     .cta p {
-      max-width: 700px;
+      max-width: 720px;
       margin: 0 auto 25px;
       color: #e5e7eb;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px;
     }
 
     form {
@@ -446,6 +443,18 @@
       align-items: center;
       justify-content: center;
       font-weight: 700;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .success-message {
+      display: none;
+      background: #dcfce7;
+      color: #166534;
+      padding: 14px;
+      border-radius: 10px;
+      margin-top: 12px;
+      font-weight: 700;
     }
 
     footer {
@@ -494,16 +503,6 @@
       font-weight: 800;
       box-shadow: 0 10px 30px rgba(0,0,0,0.25);
       z-index: 2000;
-    }
-
-    .success-message {
-      display: none;
-      background: #dcfce7;
-      color: #166534;
-      padding: 14px;
-      border-radius: 10px;
-      margin-top: 12px;
-      font-weight: 700;
     }
 
     @media (max-width: 900px) {
@@ -572,7 +571,7 @@
 
   <header>
     <div class="container navbar">
-      <a href="#" class="logo">O'Level <span>Tutors</span></a>
+      <a href="#home" class="logo">O'Level <span>Tutors</span></a>
       <nav>
         <a href="#home">Home</a>
         <a href="#about">About Tutor</a>
@@ -586,7 +585,7 @@
     </div>
   </header>
 
-  <a class="whatsapp-float" href="https://wa.me/923000000000?text=Hello%20O%27Level%20Tutors%2C%20I%20want%20to%20book%20a%20free%20trial%20class" target="_blank">
+  <a class="whatsapp-float" href="https://wa.me/923064781136?text=Hello%20O%27Level%20Tutors%2C%20I%20want%20to%20book%20a%20free%20trial%20class" target="_blank">
     WhatsApp
   </a>
 
@@ -599,24 +598,24 @@
         <div class="hero-buttons">
           <a href="#contact" class="btn btn-primary">Book a Free Trial Class</a>
           <a href="#courses" class="btn btn-outline">View Courses</a>
-          <a href="https://wa.me/923000000000" target="_blank" class="btn btn-secondary">Contact on WhatsApp</a>
+          <a href="https://wa.me/923064781136" target="_blank" class="btn btn-secondary">Contact on WhatsApp</a>
         </div>
 
         <div class="badges">
-          <span class="badge">Cambridge-style preparation</span>
-          <span class="badge">Past paper focused</span>
-          <span class="badge">Online & physical options</span>
+          <span class="badge">Asif Ali — PhD Scholar</span>
+          <span class="badge">10+ Years Teaching Experience</span>
+          <span class="badge">Cambridge-Style Preparation</span>
         </div>
       </div>
 
       <div class="hero-card">
         <h3>Focused Preparation for Serious Learners</h3>
         <ul>
-          <li>Topic-wise teaching with clear explanations</li>
+          <li>O Level English Language 1123 preparation</li>
+          <li>O Level / IGCSE Islamiyat 2058 / 0493 support</li>
           <li>Past paper practice with mark scheme guidance</li>
-          <li>Model answers and exam writing support</li>
-          <li>Regular tests, feedback, and improvement plans</li>
-          <li>WhatsApp updates for students and parents</li>
+          <li>Model answers, worksheets, and exam writing support</li>
+          <li>Regular feedback for improvement</li>
         </ul>
       </div>
     </div>
@@ -625,43 +624,68 @@
   <section>
     <div class="container">
       <div class="section-title">
-        <h2>Why Students and Parents Choose Us</h2>
-        <p>Our teaching method is designed for Cambridge-style exams, where students need concepts, exam technique, structured writing, and regular practice.</p>
+        <h2>Professional O Level & IGCSE Preparation</h2>
+        <p>O'Level Tutors helps students prepare with clarity, structure, and confidence through concept-based teaching and exam-focused practice.</p>
       </div>
 
       <div class="cards">
         <div class="card">
           <div class="icon">🎓</div>
           <h3>Cambridge-Style Exam Preparation</h3>
-          <p>Lessons are planned according to the needs of O Level and IGCSE students preparing for Cambridge-style assessment.</p>
+          <p>Lessons are planned around Cambridge-style question patterns, assessment expectations, and student needs.</p>
         </div>
 
         <div class="card">
           <div class="icon">📘</div>
           <h3>Past Paper & Mark Scheme Focus</h3>
-          <p>Students learn how questions are asked, how answers are marked, and how to improve responses using past papers.</p>
+          <p>Students practise past papers and learn how examiners reward clear, relevant, and well-structured answers.</p>
         </div>
 
         <div class="card">
           <div class="icon">💡</div>
           <h3>Clear Concept Explanation</h3>
-          <p>Difficult topics are explained in simple, student-friendly language with examples and guided practice.</p>
+          <p>Difficult topics are explained in simple language with examples, notes, and guided practice.</p>
         </div>
 
         <div class="card">
           <div class="icon">📝</div>
           <h3>Notes, Worksheets & Model Answers</h3>
-          <p>Students receive structured notes, practice worksheets, writing support, and model answers for revision.</p>
+          <p>Students receive structured material that supports revision, writing practice, and exam preparation.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="bg-light" id="courses">
+  <section class="bg-light" id="about">
+    <div class="container why-grid">
+      <div>
+        <div class="section-title" style="text-align:left; margin-bottom:25px;">
+          <h2>About the Tutor</h2>
+          <p>O'Level Tutors is led by Asif Ali, an experienced teacher and PhD Scholar, offering focused academic support for O Level and IGCSE students.</p>
+        </div>
+
+        <div class="why-list">
+          <div class="why-item">Tutor Name: Asif Ali</div>
+          <div class="why-item">Qualification: PhD Scholar</div>
+          <div class="why-item">Teaching Experience: 10+ years</div>
+          <div class="why-item">Email: asifalinaseer@gmail.com</div>
+          <div class="why-item">WhatsApp: +92 306 4781136</div>
+        </div>
+      </div>
+
+      <div class="why-box">
+        <h3>Teaching Philosophy</h3>
+        <p>My teaching approach is based on clarity, structure, and regular practice. I help students understand concepts first and then train them to apply those concepts in exam-style questions.</p>
+        <p>The focus is not only on covering the syllabus, but also on developing confidence, answer-writing technique, vocabulary, expression, and exam discipline.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
     <div class="container">
       <div class="section-title">
-        <h2>Our Courses</h2>
-        <p>Specialized tuition for O Level and IGCSE English Language and Islamiyat, with flexibility to add more subjects later.</p>
+        <h2>Courses Offered</h2>
+        <p>Specialized support for O Level and IGCSE English Language and Islamiyat. More subjects can be added later as the academy grows.</p>
       </div>
 
       <div class="courses-grid">
@@ -680,7 +704,7 @@
         <div class="card course-card">
           <span class="tag">English</span>
           <h3>IGCSE English Language</h3>
-          <p>Focused support for IGCSE English learners who need stronger reading, writing, vocabulary, and exam response skills.</p>
+          <p>Focused support for IGCSE learners who need stronger reading, writing, vocabulary, and exam response skills.</p>
           <ul>
             <li>Exam-style reading skills</li>
             <li>Language analysis and writing practice</li>
@@ -704,7 +728,7 @@
         <div class="card course-card">
           <span class="tag">Islamiyat</span>
           <h3>IGCSE Islamiyat 0493</h3>
-          <p>IGCSE Islamiyat support with concept-based teaching, revision notes, paper-wise planning, and answer improvement practice.</p>
+          <p>IGCSE Islamiyat preparation with concept-based teaching, topic-wise revision, and answer improvement practice.</p>
           <ul>
             <li>Paper 1 and Paper 2 preparation</li>
             <li>Topic-wise worksheets</li>
@@ -716,35 +740,11 @@
     </div>
   </section>
 
-  <section id="about">
-    <div class="container why-grid">
-      <div>
-        <div class="section-title" style="text-align:left; margin-bottom:25px;">
-          <h2>About the Tutor</h2>
-          <p>Replace this section with your tutor’s exact name, qualifications, experience, and teaching profile.</p>
-        </div>
-
-        <div class="why-list">
-          <div class="why-item">Tutor Name: [Add Tutor Name]</div>
-          <div class="why-item">Qualification: [Add Qualification]</div>
-          <div class="why-item">Teaching Experience: [Add Years / Institutions]</div>
-          <div class="why-item">Subjects: English 1123, IGCSE English, Islamiyat 2058 / 0493</div>
-        </div>
-      </div>
-
-      <div class="why-box">
-        <h3>Teaching Philosophy</h3>
-        <p>Our aim is to make exam preparation clear, organized, and practical. Students are guided through concepts first, then trained through past paper practice, model answers, correction, and regular feedback.</p>
-        <p>The teaching approach is suitable for students who need structured guidance, confidence-building, and Cambridge-style answer writing practice.</p>
-      </div>
-    </div>
-  </section>
-
   <section class="bg-light">
     <div class="container why-grid">
       <div class="why-box">
         <h3>Why Choose O'Level Tutors?</h3>
-        <p>We focus on genuine learning, exam technique, and regular improvement. Students are not only told what to study; they are taught how to answer, how to structure ideas, and how to avoid common mistakes.</p>
+        <p>Students often struggle because they study the syllabus but do not understand how to write exam-focused answers. Our method connects concepts, past papers, mark schemes, and regular feedback.</p>
       </div>
 
       <div class="why-list">
@@ -763,7 +763,7 @@
     <div class="container">
       <div class="section-title">
         <h2>Our Learning Method</h2>
-        <p>A clear four-step method helps students move from weakness to confidence through diagnosis, concepts, practice, and feedback.</p>
+        <p>A clear four-step method helps students move from confusion to confidence.</p>
       </div>
 
       <div class="process">
@@ -776,13 +776,13 @@
         <div class="step">
           <div class="step-number">2</div>
           <h3>Concept-Building Lessons</h3>
-          <p>Topics are taught clearly with examples, explanation, and guided classroom practice.</p>
+          <p>Topics are explained clearly with examples, notes, and guided practice.</p>
         </div>
 
         <div class="step">
           <div class="step-number">3</div>
           <h3>Past Paper Practice</h3>
-          <p>Students practise Cambridge-style questions and learn how mark schemes work.</p>
+          <p>Students practise Cambridge-style questions and learn how to meet mark scheme expectations.</p>
         </div>
 
         <div class="step">
@@ -804,7 +804,7 @@
       <div class="detail-grid">
         <div class="card">
           <h3>Reading Comprehension</h3>
-          <p>Students learn how to understand questions, locate evidence, infer meaning, and answer in precise language.</p>
+          <p>Students learn how to understand questions, locate evidence, infer meaning, and answer precisely.</p>
         </div>
 
         <div class="card">
@@ -819,12 +819,12 @@
 
         <div class="card">
           <h3>Continuous Writing</h3>
-          <p>Students develop narrative, descriptive, argumentative, and discursive writing with strong planning and expression.</p>
+          <p>Students develop narrative, descriptive, argumentative, and discursive writing with planning and expression.</p>
         </div>
 
         <div class="card">
           <h3>Vocabulary & Grammar</h3>
-          <p>Lessons include vocabulary building, sentence correction, grammar accuracy, and better expression.</p>
+          <p>Lessons include vocabulary building, sentence correction, grammar accuracy, and improved expression.</p>
         </div>
 
         <div class="card">
@@ -859,12 +859,12 @@
 
         <div class="card">
           <h3>Qur’anic Passages</h3>
-          <p>Students learn themes, meanings, relevance, and how to write strong exam-focused explanations.</p>
+          <p>Students learn themes, meanings, relevance, and exam-focused explanation.</p>
         </div>
 
         <div class="card">
           <h3>Life of Prophet Muhammad ﷺ</h3>
-          <p>Lessons cover important events, background, significance, and exam-style answer development.</p>
+          <p>Lessons cover major events, background, significance, and exam-style answer development.</p>
         </div>
 
         <div class="card">
@@ -874,7 +874,7 @@
 
         <div class="card">
           <h3>Model Answers</h3>
-          <p>Students practise 10-mark and 4-mark answers with clear structure, keywords, and examiner-style explanation.</p>
+          <p>Students practise 10-mark and 4-mark answers with structure, keywords, and examiner-style explanation.</p>
         </div>
       </div>
 
@@ -954,7 +954,7 @@
 
         <div class="card">
           <span class="tag">Islamiyat</span>
-          <h3>How to Score A* in O Level Islamiyat</h3>
+          <h3>How to Prepare Effectively for O Level Islamiyat</h3>
           <p>Learn how topic-wise preparation, repeated questions, and structured answers improve performance.</p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
@@ -969,7 +969,7 @@
         <div class="card">
           <span class="tag">Past Papers</span>
           <h3>How to Use Past Papers Effectively</h3>
-          <p>Past papers are powerful only when students analyse questions, timing, and mark scheme requirements.</p>
+          <p>Past papers are useful when students analyse questions, timing, and mark scheme requirements.</p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
 
@@ -994,7 +994,7 @@
     <div class="container">
       <div class="section-title">
         <h2>Testimonials</h2>
-        <p>Editable placeholder testimonials. Replace these with real student and parent feedback after permission.</p>
+        <p>Placeholder testimonials are added for now. Replace them with real student and parent feedback after permission.</p>
       </div>
 
       <div class="testimonial-grid">
@@ -1023,10 +1023,10 @@
     <div class="container">
       <div class="cta">
         <h2>Start Your O Level Preparation Today</h2>
-        <p>Book a free trial class and discuss your subject, current level, exam goals, and preparation plan.</p>
+        <p>Book a free trial class and discuss your subject, current level, exam goals, and preparation plan with Asif Ali.</p>
         <div class="hero-buttons" style="justify-content:center;">
           <a href="#contact" class="btn btn-primary">Book Free Trial</a>
-          <a href="https://wa.me/923000000000" target="_blank" class="btn btn-outline">Contact on WhatsApp</a>
+          <a href="https://wa.me/923064781136" target="_blank" class="btn btn-outline">Contact on WhatsApp</a>
         </div>
       </div>
     </div>
@@ -1036,7 +1036,7 @@
     <div class="container">
       <div class="section-title">
         <h2>Contact / Book a Free Trial Class</h2>
-        <p>Fill in the form below or contact us directly on WhatsApp for class details, schedule, and availability.</p>
+        <p>Fill in the form below. When you submit it, your details will open directly in WhatsApp so you can send the booking request instantly.</p>
       </div>
 
       <div class="contact-grid">
@@ -1050,7 +1050,7 @@
           <label for="email">Email *</label>
           <input type="email" id="email" required />
 
-          <label for="whatsapp">WhatsApp Number *</label>
+          <label for="whatsapp">Student / Parent WhatsApp Number *</label>
           <input type="text" id="whatsapp" required />
 
           <label for="grade">Class / Grade</label>
@@ -1075,24 +1075,28 @@
           <label for="message">Message</label>
           <textarea id="message" placeholder="Write your questions or preferred class timing..."></textarea>
 
-          <button type="submit" class="btn btn-primary">Request Free Trial Class</button>
+          <button type="submit" class="btn btn-primary">Send Booking Request on WhatsApp</button>
 
           <div class="success-message" id="successMessage">
-            Thank you. Your request has been received. Please also contact us on WhatsApp for a faster response.
+            Thank you. WhatsApp has opened with your booking request.
           </div>
         </form>
 
         <div class="contact-info">
           <h3>Contact Information</h3>
-          <p><strong>WhatsApp:</strong> +92 300 0000000</p>
-          <p><strong>Email:</strong> info@oleveltutors.com</p>
-          <p><strong>Location:</strong> Lahore, Pakistan / Online Classes Available</p>
+          <p><strong>Tutor:</strong> Asif Ali</p>
+          <p><strong>Qualification:</strong> PhD Scholar</p>
+          <p><strong>Experience:</strong> 10+ years</p>
+          <p><strong>WhatsApp:</strong> +92 306 4781136</p>
+          <p><strong>Email:</strong> asifalinaseer@gmail.com</p>
+          <p><strong>Location:</strong> Pakistan / Online Classes Available</p>
           <p><strong>Class Modes:</strong> Online and Physical</p>
 
-          <a href="https://wa.me/923000000000" target="_blank" class="btn btn-primary">Message on WhatsApp</a>
+          <a href="https://wa.me/923064781136" target="_blank" class="btn btn-primary">Message on WhatsApp</a>
 
           <div class="map-placeholder">
-            Google Map Placeholder
+            Location Placeholder<br />
+            Add exact academy location later if physical classes are available.
           </div>
         </div>
       </div>
@@ -1103,7 +1107,7 @@
     <div class="container footer-grid">
       <div>
         <h3>O'Level Tutors</h3>
-        <p>Independent O Level and IGCSE tutoring for English Language and Islamiyat with Cambridge-focused preparation, past paper practice, and structured feedback.</p>
+        <p>Professional O Level and IGCSE tutoring for English Language and Islamiyat with Cambridge-focused preparation, past paper practice, and structured feedback.</p>
       </div>
 
       <div>
@@ -1125,9 +1129,10 @@
 
       <div>
         <h4>Contact</h4>
-        <p>WhatsApp: +92 3064781136</p>
+        <p>Asif Ali</p>
+        <p>WhatsApp: +92 306 4781136</p>
         <p>Email: asifalinaseer@gmail.com</p>
-        <p>Location: Lahore, Pakistan</p>
+        <p>Pakistan / Online Classes Available</p>
         <a href="https://wa.me/923064781136" target="_blank">Contact on WhatsApp</a>
       </div>
     </div>
@@ -1142,14 +1147,39 @@
     document.getElementById("trialForm").addEventListener("submit", function(event) {
       event.preventDefault();
 
+      const WHATSAPP_NUMBER = "923064781136";
+
       const studentName = document.getElementById("studentName").value.trim();
+      const parentName = document.getElementById("parentName").value.trim();
       const email = document.getElementById("email").value.trim();
       const whatsapp = document.getElementById("whatsapp").value.trim();
+      const grade = document.getElementById("grade").value.trim();
+      const subject = document.getElementById("subject").value;
+      const mode = document.getElementById("mode").value;
+      const message = document.getElementById("message").value.trim();
 
       if (!studentName || !email || !whatsapp) {
         alert("Please fill in Student Name, Email, and WhatsApp Number.");
         return;
       }
+
+      const text =
+`Hello O'Level Tutors, I want to book a free trial class.
+
+Student Name: ${studentName}
+Parent Name: ${parentName || "Not provided"}
+Email: ${email}
+WhatsApp Number: ${whatsapp}
+Class / Grade: ${grade || "Not provided"}
+Subject Required: ${subject}
+Preferred Class Mode: ${mode}
+Message: ${message || "No extra message"}
+
+Please share class details, schedule, and availability.`;
+
+      const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+      window.open(whatsappURL, "_blank");
 
       document.getElementById("successMessage").style.display = "block";
       this.reset();
